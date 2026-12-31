@@ -13,7 +13,7 @@
   "typesVersions": {
     "*": {
       "index": [
-        "./index.d.ts"
+        "./dist/index.d.ts"
       ]
     }
   },
